@@ -29,13 +29,15 @@ Built around five engineering principles:
 | [`observe`](./observe) | Context-aware logging, tracing & Prometheus metrics | `NewLogger`, `InitTracer`, `HTTPMetrics`, `WithRequestID`, `WithActorID` |
 | [`httpkit`](./httpkit) | Composable stdlib `net/http` middleware & server runner | `Chain`, `RequestID`, `Recover`, `AccessLog`, `CORS`, `DecodeJSON`, `WriteError`, `RunServer` |
 | [`ws`](./ws) | Topic-partitioned real-time WebSocket hub | `Hub`, `HubConfig`, `ServeWS`, `Publish`, `Broadcast`, `Stats` |
+| [`alert`](./alert) | Dual-transport Telegram/Log API alerting & incident cooldowns | `TelegramNotifier`, `LogAPINotifier`, `CooldownGuard`, `AsyncDispatcher`, `ScrubText`, `FingerprintIncident` |
+| [`fealert`](./fealert) | Zero-noise browser JS error receiver & flood circuit-breakers | `Handler`, `SignRollingToken`, `VerifyOrigin`, `ShouldDropNoise`, `BuildDedupKey` |
 
 ---
 
 ## Installation
 
 ```bash
-go get github.com/andynghi/betx-kit@v0.1.0
+go get github.com/andynghi/betx-kit@v0.2.0
 ```
 
 Requires **Go 1.25+**.

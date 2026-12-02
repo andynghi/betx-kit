@@ -12,4 +12,6 @@
 //   - observe: context-aware slog logging, OpenTelemetry tracing, and Prometheus metrics.
 //   - httpkit: composable stdlib net/http middleware, strict JSON I/O, and graceful server lifecycle.
 //   - ws: race-free, topic-partitioned WebSocket fan-out hub with slow-consumer eviction.
+//   - alert: dual-transport Telegram/Log API alerting, PII/secret scrubbing, and send-then-mark incident cooldowns.
+//   - fealert: zero-noise browser JS exception receiver with 12h rolling HMAC, proxy-safe origin guards, and flood circuit-breakers.
 package betxkit
